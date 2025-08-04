@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Labs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Navbar -->
+  <header class="navbar">
+    <div class="logo">Elevate Labs</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Empowering Innovation in Data, Design & Development</h1>
+    <p>Join Elevate Labs to explore cutting-edge IT services, real-world internships, and e-learning resources tailored to your growth.</p>
+    <a href="#internships" class="cta-button">Explore Internships</a>
+  </section>
+
+  <!-- Internships Section -->
+  <section id="internships" class="internships">
+    <h2>Internship Domains</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Build responsive websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+      </div>
+      <div class="card">
+        <h3>Data Science</h3>
+        <p>Analyze real-world datasets using Python, Pandas, and machine learning models.</p>
+      </div>
+      <div class="card">
+        <h3>UI/UX Design</h3>
+        <p>Create intuitive user interfaces and improve user experience through design thinking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section id="why-us" class="why-us">
+    <h2>Why Choose Elevate Labs?</h2>
+    <ul>
+      <li>✅ Hands-on projects with mentorship</li>
+      <li>✅ Flexible remote internships</li>
+      <li>✅ Resume-building experience</li>
+      <li>✅ Certificate upon completion</li>
+    </ul>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>What Interns Say</h2>
+    <div class="quotes">
+      <blockquote>
+        “Elevate Labs helped me land my first tech job. The mentorship was amazing!”  
+        <span>— Priya, Web Dev Intern</span>
+      </blockquote>
+      <blockquote>
+        “The data science internship was hands-on and practical. I learned so much!”  
+        <span>— Arjun, Data Intern</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Get in Touch</h2>
+    <p>Have questions? Reach out to us via email or follow us on social media.</p>
+    <a href="mailto:info@elevatelabs.com" class="email-button">Email Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow Elevate Labs:</p>
+    <div class="social">
+      <a href="https://uk.linkedin.com/company/bebwwijwi?trk=similar-pages" target="_blank">LinkedIn</a>
+      <a href="#" target="_blank">Twitter</a>
+      <a href="#" target="_blank">Instagram</a>
+    </div>
+    <p>&copy; 2025 Elevate Labs. All rights reserved.</p>
+  </footer>
+
+  <script>
+  function toggleMenu() {
+    const navLinks = document.querySelector('nav ul');
+    navLinks.classList.toggle('show');
+  }
+
+  
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      const navLinks = document.querySelector('nav ul');
+      if (navLinks.classList.contains('show')) {
+        navLinks.classList.remove('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
